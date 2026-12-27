@@ -13,4 +13,7 @@ Project Files:
 Objective:To implement and simulate arithmetic and logical operations using Verilog.
 
 Simulation: EDA Playground
+## EDA Playground Simulation
+
+View My 4-Bit ALU Project( https://edaplayground.com/x/GGu_)
 
